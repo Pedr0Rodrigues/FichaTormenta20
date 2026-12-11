@@ -1145,7 +1145,7 @@ const GER = (() => {
     const og = f.origem.id ? IDX.origens[f.origem.id] : null, cl = f.niveis.length ? E.classe(f.niveis[0]) : null, dv = f.deus.id ? IDX.deuses[f.deus.id] : null;
     const orig = og ? 'cresceu como ' + og.nome.toLowerCase() : 'foi criado para um propósito que ainda tenta entender';
     f.historia = nomeCurto(f) + ' ' + orig + '. ' + pick(GANCHOS) + ' ' + (cl ? 'Hoje trilha o caminho de ' + cl.nome.toLowerCase() + '. ' : 'Ainda procura o próprio caminho. ') +
-      (dv ? 'Reza a ' + dv.nome + ' sempre que a situação aperta. ' : '') + 'Hoje ' + pick(MOTIVOS) + '.';
+      (dv ? 'Reza a ' + dv.nome + ' sempre que a situação aperta. ' : '') + 'Assim, ' + pick(MOTIVOS) + '.';
   }
   function sortearNotas(f) { f.notas = 'Defeito: ' + pick(DEFEITOS) + '.'; }
   function textos(f) { sortearAparencia(f); sortearHistoria(f); sortearNotas(f); }
